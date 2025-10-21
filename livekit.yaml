@@ -1,0 +1,9 @@
+port: 7880
+rtc:
+  tcp_ports:
+    - 7881
+  udp_ports:
+    - 50000-60000
+keys:
+  devkey: secret
+log_level: info
